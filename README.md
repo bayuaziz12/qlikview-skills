@@ -18,7 +18,7 @@ read an existing document's sheets, objects, fields and load script.
 Copy this folder to your Claude Code skills directory:
 
 ```powershell
-git clone <this-repo-url> "$env:USERPROFILE\.claude\skills\qlikview"
+git clone https://github.com/bayuaziz12/qlikview-skills.git "$env:USERPROFILE\.claude\skills\qlikview"
 ```
 
 Then ask Claude something like "buat dashboard qlikview dari file sales.csv".
